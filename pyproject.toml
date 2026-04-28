@@ -1,0 +1,9 @@
+[project]
+name = "olla"
+version = "0.1.0"
+description = "P2P money with context — reto técnico HabiCapital practicantes 2026-Q2"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
